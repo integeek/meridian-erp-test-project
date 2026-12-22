@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Access Meridian ERP,20,10,5,33,6.79,0.000%,2.21435,11.80,0.27,5455.0
+TOTAL,20,10,5,33,6.79,0.000%,2.21435,11.80,0.27,5455.0
